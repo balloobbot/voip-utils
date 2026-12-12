@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0
+
+- Add `RtpDatagramProtocol.queue_audio` to queue audio from the event loop without waiting for it to play, and `wait_for_queued_audio` to wait until it is sent
+- Add the `RtpDatagramProtocol.opus_payload_type` property to read and change the payload type of a protocol
+- Send queued audio chunks that are shorter than an RTP frame without silence between them
+
 ## 0.5.1
 
 - Fix SSRC and timestamp resets across audio chunks and resets
